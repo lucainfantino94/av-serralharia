@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — AV Serralharia</title>
+  <meta name="description" content="Entre em contacto com a AV Serralharia para pedir um orçamento sem compromisso.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-brand">
+        <svg class="logo-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <rect width="64" height="64" rx="10" fill="#22262e"/>
+          <path d="M32 6 L58 32 L32 58 L6 32 Z" fill="none" stroke="#d9832e" stroke-width="3"/>
+          <text x="32" y="40" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#eceef0" text-anchor="middle">AV</text>
+        </svg>
+        <span>AV <strong>Serralharia</strong></span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html" class="is-active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Fale connosco</span>
+        <h1>Contacto</h1>
+        <p>Peça o seu orçamento sem compromisso. Responderemos assim que possível.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <div class="card">
+              <h3>Morada</h3>
+              <p>Rua Exemplo, 123<br>4000-000 Porto, Portugal</p>
+              <span class="placeholder-tag">Morada a confirmar</span>
+            </div>
+            <div class="card">
+              <h3>Telefone</h3>
+              <p><a href="tel:+351900000000">+351 900 000 000</a></p>
+              <span class="placeholder-tag">Número a confirmar</span>
+            </div>
+            <div class="card">
+              <h3>Email</h3>
+              <p><a href="mailto:geral@avserralharia.pt">geral@avserralharia.pt</a></p>
+              <span class="placeholder-tag">Email a confirmar</span>
+            </div>
+            <div class="card">
+              <h3>Horário</h3>
+              <p>Seg–Sex: 09h00 – 18h00<br>Sáb: 09h00 – 13h00</p>
+              <span class="placeholder-tag">Horário a confirmar</span>
+            </div>
+          </div>
+
+          <form class="form" id="contact-form" data-recipient="geral@avserralharia.pt" novalidate>
+            <div class="form-row form-row--split">
+              <div>
+                <label for="name">Nome *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div>
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+            <div class="form-row form-row--split">
+              <div>
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div>
+                <label for="subject">Assunto</label>
+                <input type="text" id="subject" name="subject" placeholder="Ex.: Orçamento para portão">
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="message">Mensagem *</label>
+              <textarea id="message" name="message" required placeholder="Descreva o seu projeto ou pedido..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Enviar mensagem</button>
+            <p class="form-note">Ao submeter, o seu cliente de email abrirá com a mensagem já preenchida para envio.</p>
+            <p class="form-status" id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>AV Serralharia</h4>
+          <p>Serralharia e metalomecânica com rigor e atenção ao detalhe em cada projeto.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:geral@avserralharia.pt">geral@avserralharia.pt</a></li>
+            <li><a href="tel:+351900000000">+351 900 000 000</a></li>
+            <li>Morada a confirmar</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="footer-year"></span> AV Serralharia. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
